@@ -2,8 +2,6 @@
 
 An interactive Excel dashboard tracking COVID-19 cases, deaths and recoveries, built with Power Query and Power Pivot.
 
-![Dashboard](dashboard.png)
-
 ## Data
 Country-wise and daily data for 188 countries across 6 WHO regions, 22 January to 27 July 2020.
 
